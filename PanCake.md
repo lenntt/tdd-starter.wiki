@@ -4,3 +4,9 @@ Sample output:
 ```
 [ "1", "2" , "Pan", "4", "Cake", "Pan", "7", "8", "Pan", "Cake", "11", "Pan", "13", "14", "PanCake", "16", "17", "Pan", "19", "Cake", ... etc up to 100]
 ```
+
+
+Steps:
+- Red (write a failing test)
+- Green (write the minimal code implementation)
+- Refactor (remove duplication)
