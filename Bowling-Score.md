@@ -22,6 +22,8 @@ These bonus throws are taken as part of the same turn.  If a bonus ball knocks d
 The game score is the total of all frame scores.
 
 
+## extra 
+
 Feel free to experiment with this: https://www.bowlinggenius.com/ 
 
 Examples
