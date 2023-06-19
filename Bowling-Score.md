@@ -38,6 +38,8 @@ score([10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]) -> 300
 
 URL SUT: https://72c9-185-184-111-34.eu.ngrok.io/
 
+(this URL only tends to be UP during trainings - it is a running instance of: https://github.com/xebiaquality/tdd-bowling)
+
 One request returns a full game, but in chunks using [Server sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events). The chunks are sent with a small delay of a few hundred ms, every chunk represents the throw of a ball.
 
 The exercise is to implement a program that prints the live score (including intermediate score while the game has not ended) to the console. Incomplete frames can be scored as if the remaining throws were 0.
