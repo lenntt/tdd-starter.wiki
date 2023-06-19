@@ -22,7 +22,7 @@ These bonus throws are taken as part of the same turn.  If a bonus ball knocks d
 The game score is the total of all frame scores.
 
 
-## extra 
+## Extra 
 
 Feel free to experiment with this: https://www.bowlinggenius.com/ 
 
@@ -34,5 +34,54 @@ score([1,0, 0,0, 0,0, 0,0, 0,0, 0,0, 0,0, 0,0, 0,0, 0,0]) -> 1
 score([10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]) -> 300
 ```
 
+## Extended exercise: real SUT
 
 URL SUT: https://72c9-185-184-111-34.eu.ngrok.io/
+
+One request returns a full game, but in chunks using [Server sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events). The chunks are sent with a small delay of a few hundred ms, every chunk represents the throw of a ball.
+
+The exercise is to implement a program that prints the live score (including intermediate score while the game has not ended) to the console. 
+
+A response may look like:
+```
+data: {"state":"next","pins":9}
+
+data: {"state":"next","pins":0}
+
+data: {"state":"next","pins":1}
+
+data: {"state":"next","pins":0}
+
+data: {"state":"next","pins":6}
+
+data: {"state":"next","pins":3}
+
+data: {"state":"next","pins":0}
+
+data: {"state":"next","pins":10}
+
+data: {"state":"next","pins":6}
+
+data: {"state":"next","pins":3}
+
+data: {"state":"next","pins":0}
+
+data: {"state":"next","pins":10}
+
+data: {"state":"next","pins":0}
+
+data: {"state":"next","pins":6}
+
+data: {"state":"next","pins":8}
+
+data: {"state":"next","pins":2}
+
+data: {"state":"next","pins":6}
+
+data: {"state":"next","pins":1}
+
+data: {"state":"next","pins":3}
+
+data: {"state":"end","pins":6}
+```
+
