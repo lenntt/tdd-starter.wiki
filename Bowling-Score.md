@@ -36,7 +36,7 @@ score([10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]) -> 300
 
 ## Extended exercise: real SUT
 
-URL SUT: https://72c9-185-184-111-34.eu.ngrok.io/
+URL SUT:  https://tdd-bowling-alcckkju2q-ez.a.run.app/
 
 (this URL only tends to be UP during trainings - it is a running instance of: https://github.com/xebiaquality/tdd-bowling)
 
