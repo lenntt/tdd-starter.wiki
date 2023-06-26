@@ -87,3 +87,6 @@ data: {"state":"next","pins":3}
 data: {"state":"end","pins":6}
 ```
 
+A way of thinking about mock, boundaries and Testability (Controllabillity, Observability) 
+
+![image](https://github.com/lenntt/tdd-starter/assets/9061205/8c604b67-d70b-427c-97f9-f625e928a73f)
