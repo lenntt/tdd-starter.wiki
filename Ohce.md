@@ -1,5 +1,3 @@
-# Ohce Kata
-
 ## Goal
 Build a console application that echoes the reverse of what you input through the console. 
 
