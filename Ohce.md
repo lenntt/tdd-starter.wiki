@@ -32,3 +32,4 @@ $ Stop!
 
 ## Some hints
 - Testing or mocking stdin/stdout using your unit test framework is (most probably) hard, can you lift the write/exit/input behaviour outside your function you are testing? (using testing doubles, is fine as well)
+- How can you take control over your 'system time' inside your test?
